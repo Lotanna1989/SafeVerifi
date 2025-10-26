@@ -1,0 +1,5 @@
+
+members = [
+"contracts/verification",
+"contracts/token",
+]
